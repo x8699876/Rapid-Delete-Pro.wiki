@@ -15,6 +15,22 @@ on unix(linux):  run rdpro.sh
 
 
 # rdpro -h for help
+`RdPro  - A Powerful Recursive Directory Delete Utility (v0.9 build 203 MHISoft Oct 2014, Tony Xue)`
+`Usages:`
+         `rdpro [option] path-to-search [target-dir]`
+          `path-to-search  root path to search, default to the current dir.`
+         `-d/-dir specify the target dir`
+         `-f force delete`
+         `-i interactive`
+         `-v verbose mode`
+         `-w number of worker threads`
+`Examples:`
+        `Remove everything under a dir: rdpro c:\mytempfiles`
+        `Remove all directories that matches a specified name recursively:`
+                `rdpro -d target s:\projects`
+                `rdpro s:\projects target`
+        `Remove files matches a pattern recursively: rdpro s:\projects -d target *.war`
+
 
 # Examples:
 
@@ -31,16 +47,16 @@ on unix(linux):  run rdpro.sh
 
 * purge a old big directory
 
-> S:\src\b1210-trunk>rdpro
+S:\src\b1210-trunk>rdpro
 
-> Start to delete everything under "S:\src\b1210-trunk" (y/n or h for help)?y
->  *Warning* There is no way to undelete. Confirm again (y/n or h for help)?y
-> working.
-> Confirm to delete file:S:\src\b1210-trunk\.externals(y/n/all)?dfd
->         response "dfd" not recognized. input again:all
-> -
-> Done in 29 seconds.
-> Dir Removed:14285, Files removed:84409
+> ``> Start to delete everything under "S:\src\b1210-trunk" (y/n or h for help)?y``
+> ``>  *Warning* There is no way to undelete. Confirm again (y/n or h for help)?y``
+> ``> working.``
+> ``> Confirm to delete file:S:\src\b1210-trunk\.externals(y/n/all)?dfd``
+> ``>         response "dfd" not recognized. input again:all``
+> ``> -``
+> ``> Done in 29 seconds.``
+> ``> Dir Removed:14285, Files removed:84409``
 
 
 If somehow it leaves some empty directory after running it, make sure they are locked and run it again. 
