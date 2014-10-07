@@ -62,12 +62,7 @@ Dir Removed:14285, Files removed:84409
 </pre>
 
 
-If somehow it leaves some empty directory after running it, make sure they are locked and run it again.
-# What is RdPro
-
-
 If somehow it leaves some empty directory after running it, make sure they are locked and run it again. 
-
 
 ==Disclaimer:==
 * Deleted files do not go to recycle bin and can't be recovered.
