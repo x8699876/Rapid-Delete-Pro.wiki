@@ -4,8 +4,8 @@ An example content of the property file:
 > pathToUnlinkDirExecutable=s:/bin/rdpro/tools/linkd.exe
 
 # Symbolic and Hard Links
-*On Mac, I use the shipped hlink under tools to make the hard link. Symbolic links can be made by "ln -s" command. 
-*On Windows, the linkd tool shipped under tools is used to make the hard link. while soft links can be made using "MKLINK [[/D] | [/H] | [/J]] Link Target". You have to elevate the privileged through. see https://stackoverflow.com/questions/23217460/how-to-create-soft-symbolic-link-using-java-nio-files
+* On Mac, I use the shipped hlink under tools to make the hard link. Symbolic links can be made by "ln -s" command. 
+* On Windows, the linkd tool shipped under tools is used to make the hard link. while soft links can be made using "MKLINK [[/D] | [/H] | [/J]] Link Target". You have to elevate the privileged through. see https://stackoverflow.com/questions/23217460/how-to-create-soft-symbolic-link-using-java-nio-files
 
 
 # Road Map
