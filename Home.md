@@ -1,7 +1,9 @@
 # Config the external directory link unlink tool
 By default, the distribution comes with a tools directory which contains the hard link unlink tool. Put it under [your user home]/rdpro/tools for MacOS. For Windows, the default location is C:/bin/rdpro/tools/linkd.exe.  If you want a different location different location for the unlink tools, config it through the [your user home]/rdpro.properties file. 
 An example content of the property file:
+* windows: default_linkd_path = "C:/bin/rdpro/tools/linkd.exe" ;
 > pathToUnlinkDirExecutable=s:/bin/rdpro/tools/linkd.exe
+* Mac: default_mac_hunlink_path = System.getProperty("user.home")+ "/bin/rdpro/tools/hunlink" ;
 
 # Symbolic and Hard Links
 * On Mac, I use the shipped hlink under tools to make the hard link. Symbolic links can be made by "ln -s" command. 
