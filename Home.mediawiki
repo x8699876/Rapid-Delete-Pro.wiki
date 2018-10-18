@@ -5,7 +5,7 @@ For Windows, the default location is `C:/bin/rdpro/tools/linkd.exe`.
 If you want a different location different location for the unlink tools, config it through the <pre>[your user home]/rdpro.properties </pre> file. An example content of the property file:
 `pathToUnlinkDirExecutable=s:/bin/rdpro/tools/linkd.exe %s /D`
 
-Symbolic links and Hard Links
+===Symbolic links and Hard Links===
 * On MacOs/Unix/Linux, I use the shipped hlink and hunlink under tools dir to make and remove the hard links. Symbolic or soft links can be made by 
 <pre>ln -s source target_symbolic_link</pre>
 So to switch to unlink suhch symbolic links, create the ~/[user]/rdpro.properties with this content: 
