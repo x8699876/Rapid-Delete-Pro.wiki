@@ -1,15 +1,15 @@
-# Config the external directory link unlink tool
+===Config the external directory link unlink tool===
 By default, the distribution comes with a tools directory which contains the hard link unlink tool. Put it under `[your user home]/bin/rdpro/tools/hunlink` for MacOS. 
 For Windows, the default location is `C:/bin/rdpro/tools/linkd.exe`.  
 
 If you want a different location different location for the unlink tools, config it through the [your user home]/rdpro.properties file. An example content of the property file:
-`pathToUnlinkDirExecutable=s:/bin/rdpro/tools/linkd.exe`
+`pathToUnlinkDirExecutable=s:/bin/rdpro/tools/linkd.exe %s /D`
 
-# Symbolic and Hard Links
-* On Mac, I use the shipped hlink under tools to make the hard link. Symbolic links can be made by 
-     <pre>ln -s source target_symbolic_link</pre>
-To switch to unlink the symbolic links, create the ~/[user]/rdproperties, and 
-     <pre>pathToUnlinkDirExecutable=unlink %s</pre>
+Symbolic links and Hard Links
+* On MacOs/Unix/Linux, I use the shipped hlink and hunlink under tools dir to make and remove the hard links. Symbolic or soft links can be made by 
+<pre>ln -s source target_symbolic_link</pre>
+So to switch to unlink suhch symbolic links, create the ~/[user]/rdpro.properties with this content: 
+<pre>pathToUnlinkDirExecutable=unlink %s</pre>
 
 * On Windows, the linkd tool shipped under tools is used to make the hard link. while soft links can be made using  
 >  MKLINK [/D] Link Target". 
