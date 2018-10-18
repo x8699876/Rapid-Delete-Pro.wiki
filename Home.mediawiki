@@ -6,9 +6,10 @@ If you want a different location different location for the unlink tools, config
 <pre>pathToUnlinkDirExecutable=s:/bin/rdpro/tools/linkd.exe %s /D</pre>
 
 ===Symbolic links and Hard Links===
-* On MacOs/Unix/Linux, I use the shipped hlink and hunlink under tools dir to make and remove the hard links. Symbolic or soft links can be made by 
-<pre>ln -s source target_symbolic_link</pre>
-So to switch to unlink suhch symbolic links, create the ~/[user]/rdpro.properties with this content: 
+* On MacOs/Unix/Linux, I use the shipped hlink and hunlink under tools dir to make and remove the hard links. 
+* The hunlink can remove the soft links too without touching the files under the target linked directory. 
+* Symbolic or soft links can also be made by <pre>ln -s source target_symbolic_link</pre>. So the unlink from the OS can also be used to  unlink such symbolic links
+**create the ~/[user]/rdpro.properties with this content: 
 <pre>pathToUnlinkDirExecutable=unlink %s</pre>
 
 * On Windows, the linkd tool shipped under tools is used to make the hard link. while soft links can be made using  
